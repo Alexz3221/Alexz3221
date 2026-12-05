@@ -14,12 +14,6 @@
 
 - CS & Mathematics @ CU Boulder
 - DevOps Engineer @ Spectrum
-- Previously @ Google, CoorsTek, Rocket Software
-- Currently exploring AI systems and simulation engines
+- Previously @ Google, CoorsTek, Raytheon
 
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Alexz3221&show_icons=true&theme=github_dark)
-
-</div>
+[The Stuff](https://alexz3221.github.io/Portfolio/)
