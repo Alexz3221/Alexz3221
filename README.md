@@ -13,7 +13,8 @@
 ### About Me
 
 - CS & Mathematics @ CU Boulder
-- DevOps Engineer @ Spectrum
-- Previously @ Google, CoorsTek, Raytheon
+- DevOps/ML @ Spectrum
+- SWE Intern @ Raytheon
+- Previously @ Google, CoorsTek
 
 [THE Stuff](https://alexz3221.github.io/Portfolio/)
