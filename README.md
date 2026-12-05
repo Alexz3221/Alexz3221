@@ -16,4 +16,4 @@
 - DevOps Engineer @ Spectrum
 - Previously @ Google, CoorsTek, Raytheon
 
-[The Stuff](https://alexz3221.github.io/Portfolio/)
+[![THE Stuff](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://alexz3221.github.io/Portfolio/)
