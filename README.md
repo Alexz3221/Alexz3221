@@ -3,10 +3,6 @@
 
 # Alex Zhou
 
-**Software Engineer · Computer Science & Mathematics**
-
-Interested in AI, distributed systems, computational mathematics,
-and simulation.
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=500&lines=Building+interesting+things;Exploring+complex+systems)
 
